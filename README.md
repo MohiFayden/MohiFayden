@@ -14,7 +14,7 @@ I'm Mohi, founder of **[FaydenAI](https://faydenai.com)**, an AI studio based in
 ## Now building
 
 <p align="center">
-  <a href="https://withaplomb.ai"><img src="assets/aplomb.svg" width="49%" alt="Aplomb, live: an AI speaking coach for high-stakes moments. Bring a real pitch, interview or presentation and practise it out loud until you're ready." /></a>
+  <a href="https://withaplomb.ai"><img src="assets/aplomb.svg" width="49%" alt="Aplomb, live: an AI English coach for the moments that matter. Tell it what's coming up, and it writes a lesson for that moment at your level and practises it with you out loud." /></a>
   <a href="https://faydenai.com/learn"><img src="assets/learn.svg" width="49%" alt="AI courses: video lessons from Python and the maths through deep learning and LLMs, to shipping RAG, evals and agents." /></a>
 </p>
 <p align="center">

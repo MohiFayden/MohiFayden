@@ -97,8 +97,8 @@
     <!-- What I'm doing now, one line at a time -->
     
     <g class="rot r1">
-      <text x="72" y="326" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="24" fill="#d3ddef"><tspan fill="#03eafb">&gt; </tspan>building Aplomb, an AI speaking coach</text>
-      <rect class="caret" x="647.0" y="306" width="12" height="26" fill="#03eafb"/>
+      <text x="72" y="326" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="24" fill="#d3ddef"><tspan fill="#03eafb">&gt; </tspan>building Aplomb, an AI English coach</text>
+      <rect class="caret" x="632.4" y="306" width="12" height="26" fill="#03eafb"/>
     </g>
     <g class="rot r2">
       <text x="72" y="326" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="24" fill="#d3ddef"><tspan fill="#03eafb">&gt; </tspan>making AI courses, from Python to agents</text>
