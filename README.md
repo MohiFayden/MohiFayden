@@ -31,7 +31,7 @@ I'm Mohi, founder of **[FaydenAI](https://faydenai.com)**, an AI studio based in
 
 ## Toolbox
 
-<img src="assets/toolbox.svg" width="100%" alt="AI: Claude, OpenAI, ElevenLabs, agents and tools, RAG, evals, realtime voice. Backend: Python, FastAPI, PostgreSQL, SQLAlchemy, Redis, WebSockets, Railway. Web: TypeScript, Next.js, React, Tailwind CSS, Vitest. Apps: Kotlin Multiplatform, Compose, Android, iOS, Swift, SwiftUI, macOS. Workflow: Claude Code, spec-first, Git worktrees, CI/CD." />
+<img src="assets/toolbox.svg" width="100%" alt="AI: LLMs, agents and tools, RAG, evals, prompting, speech AI, realtime voice. Backend: Python, FastAPI, PostgreSQL, SQLAlchemy, Redis, WebSockets, Railway. Web: TypeScript, Next.js, React, Tailwind CSS, Vitest. Apps: Kotlin Multiplatform, Compose, Android, iOS, Swift, SwiftUI, macOS. Workflow: Claude Code, spec-first, Git worktrees, CI/CD." />
 
 ## In the workshop
 
